@@ -6,6 +6,7 @@
 # Important information about the tutorial
 * Read the complete tutorial or your wont get a nice answer
 * You need to have experience with Webservers (or Webhosting) - I wont explain everything in that tutorial
+* I will add pictures as soon as possible
 
 # Installation
 
