@@ -43,3 +43,5 @@
 * Username: admin@admin.com
 
 * Passwort: password
+
+**Change** the password, or everyone who knows the url to the webpanel is able to log in
