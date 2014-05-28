@@ -2,6 +2,8 @@
 * The Store Plugin by alongubkin
 * A Apache WebServer (nginx is not supported; use it at your own risk)
 * php short open tags ENABLED
+* Access to the Store Databasefrom the Webspace
+* A working mysql database driver
 
 # Important information about the tutorial
 * Read the complete tutorial or your wont get a nice answer
