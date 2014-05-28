@@ -24,9 +24,7 @@
 
 **Replace** the configuration with your own configuration
 
-**Open** the database.php with your preferred editor (I am using notepad++)
-
-**Replace the configuration with your own configuration**
+**Remove** the [] inside the "" (You will know what this means when you see it)
 
 **Rename** the config.sample.php to config.php
 
