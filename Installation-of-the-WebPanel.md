@@ -34,7 +34,7 @@
 
 **Upload** all the files to your Webspace
 
-**Import** the application/sql/ion_auth.sql with phpmyadmin (there are alot tutorials on the web)
+**Import** the application/sql/ion_auth.sql with phpmyadmin into the store database (there are alot tutorials on the web)
 
 **Open** the link to your Webpanel in your browser (usually this is http://LINK-TO-YOUR-WEBSPACE/UPLOAD-DIR)
 
