@@ -1,16 +1,17 @@
-# Requirements
+## Requirements
 * The Store Plugin by alongubkin
 * A Apache WebServer (nginx is not supported; use it at your own risk)
+* PHP >= 5.3 < 5.6 (tested on 5.3 and 5.4; 5.4 is prefered; 5.5 should work; 5.6 requires a change in the CI Core files)
 * php short open tags ENABLED
 * Access to the Store Database from the Webspace
 * A working mysql database driver
 
-# Important information about the tutorial
+## Important information about the tutorial
 * Read the complete tutorial or your wont get a nice answer
 * You need to have experience with Webservers (or Webhosting) - I wont explain everything in that tutorial
 * I will add pictures as soon as possible
 
-# Installation
+## Installation
 
 **Download** a copy of the Webpanel from Github
 
