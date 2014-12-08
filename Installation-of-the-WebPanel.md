@@ -3,7 +3,7 @@
 * A Apache WebServer (nginx is not supported; use it at your own risk)
 * PHP >= 5.3 < 5.6 (tested on 5.3 and 5.4; 5.4 is prefered; 5.5 should work; 5.6 requires a change in the CI Core files)
 * php bcmath
-* Access to the Store Database from the Webspace
+* Access to the Store Database from the Webspace (webpanel db = store db)
 * A working mysql database driver
 
 ## Important information about the tutorial
