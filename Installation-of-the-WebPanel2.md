@@ -1,1 +1,1 @@
-sdadasdsa
+Refer to this page: https://github.com/SourceMod-Store/WebPanel-Core/wiki/Installing-and-Updating
